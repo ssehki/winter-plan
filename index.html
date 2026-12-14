@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building through winter</title>
+<meta name="claude:search" content="A 30-day TikTok content plan shown one day at a time, made to open from a phone home screen. Each day has a theme, an on-screen hook, a shot list to tick off, a voiceover script to read and copy, and an outfit, with filmed and posted check-offs. Soft blush and cocoa colors with elegant serif headings, like a personal planner app.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Winter Plan">
+<meta name="theme-color" content="#FBF5F1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Work+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#FBF5F1,#171113);--card:light-dark(#FFFFFF,#221A1D);--ink:light-dark(#241318,#F4EAE5);--mute:light-dark(#7A6A6D,#A6969A);--line:light-dark(#EEDFE0,#3A2D31);--pink:light-dark(#B85C82,#E38AAE);--soft:light-dark(#F8E6EC,#3A2630);--gold:light-dark(#9A7A45,#D2B47E);--ok:light-dark(#2F6B3A,#9FD6A8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Work Sans',system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2,.serif{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+.wrap{max-width:620px;margin:0 auto;padding:22px 16px 60px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.top{display:flex;align-items:flex-end;justify-content:space-between;gap:12px}
+.top h1{font-size:38px}
+.top p{margin:4px 0 0;color:var(--mute);font-size:14px}
+.count{text-align:right;flex:none}
+.count b{display:block;font-family:'Cormorant Garamond',serif;font-size:34px;line-height:1;color:var(--pink)}
+.count span{font-size:13px;color:var(--mute)}
+.dots{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:3px;margin:16px 0 4px}
+.dots i{height:6px;border-radius:9px;background:var(--line)}
+.dots i.f{background:light-dark(#E8B4C8,#7A4A5E)}.dots i.p{background:var(--pink)}
+.key{display:flex;gap:14px;font-size:13px;color:var(--mute)}
+.key i{display:inline-block;width:10px;height:6px;border-radius:9px;margin-right:5px;vertical-align:middle}
+</style>
+<header class="top">
+  <div><h1>Building through winter</h1><p>30 days · one video a day · no talking to camera</p></div>
+  <div class="count"><b id="posted">0/30</b><span>posted</span></div>
+</header>
+<div class="dots" id="dots"></div>
+<div class="key"><span><i style="background:light-dark(#E8B4C8,#7A4A5E)"></i>filmed</span><span><i style="background:var(--pink)"></i>posted</span></div>
+
+<style>
+.strip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;margin:20px -16px 0;padding:4px 16px 10px;scrollbar-width:none}
+.strip::-webkit-scrollbar{display:none}
+.chip{flex:none;scroll-snap-align:center;width:58px;padding:8px 0;border:1px solid var(--line);border-radius:16px;background:var(--card);text-align:center;line-height:1.15}
+.chip small{display:block;font-size:11px;color:var(--mute)}
+.chip b{display:block;font-family:'Cormorant Garamond',serif;font-size:24px}
+.chip.on{background:var(--pink);border-color:var(--pink);color:light-dark(#fff,#241318)}
+.chip.on small{color:inherit;opacity:.85}
+.chip.done{border-color:var(--pink)}
+.chip.today:not(.on) b{color:var(--pink)}
+</style>
+<nav class="strip" id="strip" aria-label="Days"></nav>
+
+<style>
+.card{margin-top:10px;padding:22px 20px;border-radius:24px;background:var(--card);border:1px solid var(--line);box-shadow:0 10px 30px light-dark(rgba(36,19,24,.06),rgba(0,0,0,.3))}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pill{padding:5px 12px;border-radius:999px;background:var(--soft);color:var(--pink);font-size:13px;font-weight:600}
+.date{font-size:14px;color:var(--mute)}
+.day{font-size:46px;margin:14px 0 2px}
+.lbl{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:26px 0 8px;font-size:13px;font-weight:600;color:var(--gold)}
+.copy{border:1px solid var(--line);background:none;border-radius:999px;padding:8px 14px;min-height:36px;font-size:13px;font-weight:500;color:var(--pink)}
+.hook{font-family:'Cormorant Garamond',serif;font-size:28px;line-height:1.15;font-weight:600;margin:0}
+.shots{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.shots button{display:flex;align-items:center;gap:12px;width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:14px;background:none;text-align:left;font-size:15px}
+.shots .box{flex:none;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--pink);display:grid;place-items:center;font-size:13px;color:light-dark(#fff,#241318)}
+.shots .done{color:var(--mute);text-decoration:line-through}
+.shots .done .box{background:var(--pink)}
+.vo{font-size:17px;line-height:1.7;margin:0}
+.vo em{font-style:normal;font-size:13px;font-weight:600;color:var(--pink);background:var(--soft);padding:1px 7px;border-radius:6px;white-space:nowrap}
+.fit{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;background:var(--soft)}
+.fit svg{flex:none;color:var(--pink)}
+.fit p{margin:0;font-size:15px}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:26px}
+.tog{min-height:50px;border-radius:999px;border:1.5px solid var(--pink);background:none;color:var(--pink);font-weight:600;font-size:15px}
+.tog.on{background:var(--pink);color:light-dark(#fff,#241318)}
+.nav{display:flex;justify-content:space-between;margin-top:16px}
+.nav button{border:none;background:none;color:var(--mute);font-size:15px;min-height:44px;padding:0 4px}
+</style>
+<main class="card" id="card" aria-live="polite"></main>
+<div class="nav"><button id="prev">‹ Previous day</button><button id="next">Next day ›</button></div>
+
+<style>
+.how{margin-top:34px}
+.how h2{font-size:26px;margin-bottom:12px}
+.week{display:grid;gap:6px}
+.week div{display:grid;grid-template-columns:48px 1fr;gap:10px;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
+.week b{color:var(--pink);font-weight:600}
+.steps{margin:16px 0 0;padding-left:20px;color:var(--mute);font-size:15px}
+.steps li{margin-bottom:4px}
+</style>
+<section class="how">
+  <h2>The weekly rhythm</h2>
+  <div class="week" id="week"></div>
+  <ol class="steps">
+    <li>Film the clips, 2–4 seconds each, a few extra.</li>
+    <li>Put the hook on screen in the first second.</li>
+    <li>Record the voiceover in CapCut, add auto-captions and a quiet trending sound.</li>
+  </ol>
+</section>
+
+</div>
+
+<script>
+{
+const START = [2026, 11, 14];
+const D = [
+["Laptop work vlog","Bare-face close-up → skincare → 3–5 makeup steps → hair flip → grab laptop + bag → typing at desk (over the shoulder) → coffee / out the door","day 1 of building my businesses through winter instead of letting it eat me alive","It's December, it's cold, and this is usually when I disappear. So this year I'm doing the opposite. I'm a college student running a hair business, building a tech company, and coding my own apps, and for the next 30 days I'm bringing you with me. Today: get ready, because getting dressed is half the battle. Then I'm working on my businesses for the rest of the day. Day 1. Let's see if I actually stick to it.","White fitted tee, hair down, gold jewelry"],
+["Makeup voiceover","Full makeup routine in 6–8 clips → finished look at the end","things I stopped doing that made me actually like my life","Day 2. While I do my makeup, here's what I stopped doing this year. I stopped waiting to feel ready before starting things. I built apps before I felt like a real coder. I stopped explaining my plans to people who were never going to get it. I stopped acting like rest is something I have to earn. And I stopped hiding what I'm building, which is literally why this series exists. What did you stop doing?","Fitted black top, gold hoops"],
+["Day in my life","Blinds/morning → room → coffee → walking in the cold → library/desk studying → answering client messages on phone → dinner → night routine","day in my life: college student running businesses during finals week","Day 3. Finals week, so today's mostly studying, but the business stuff doesn't stop. [library] Studying for [class]. [phone] Answering hair clients between study sessions. [laptop] Fixing one bug in my app because I couldn't help myself. [dinner] Real talk, I'm tired. But I'm here, and that's the whole point of this series.","Oversized hoodie, leggings, claw clip, puffer"],
+["Tech girl tip","Hand holding phone → screen-record your phone's safety settings → checking bag, coat pockets, car","how to tell if someone's tracking you with an AirTag","Day 4, and this one's important. I did a whole class project on tracker stalking, so here's how to check. On iPhone, you'll get an alert like 'AirTag found moving with you.' Don't ignore it. Tap it and you can make it play a sound. On Android, newer phones have unknown tracker alerts in the safety settings. Check your bag, your car, your coat pockets. If you find one that isn't yours and you feel unsafe, contact local police or a domestic violence hotline before you get rid of it. Send this to your girls. [double-check setting names on a current phone before filming]","Black top, glasses (mostly hands on screen)"],
+["Real talk GRWM","Bare face → skincare → makeup → getting dressed → finished look looking out a window","grwm while I'm honest about what winter does to me","Day 5. Getting ready while I'm honest. Winter is hard for me. It's dark by 5, and some days getting out of bed is the whole achievement. I'm not saying this for sympathy. I'm saying it because I know I'm not the only one, and this series is me making myself show up anyway. So if you're there too: wash your face, put on something cute, do one thing today. That's the bar.","Camel turtleneck, black trousers, small gold jewelry"],
+["Reset vlog","Messy room → cleaning timelapse → laundry → fresh sheets → wash day → hair done → writing in planner","semester's over. full reset with me","Day 6. Semester's officially over and this is what finals did to my room. [cleaning] Laundry, desk cleared, fresh sheets. [hair] Then wash day, because my hair's been in the same style all week. [planner] And I'm writing down how I want this break to feel: rested, creative, and productive without burning out.","Neutral sweatsuit + satin bonnet → fresh hair at the end"],
+["Recap + batch film","Best clips of the week into a CapCut photo-dump template → after posting, batch film Days 8–10","week 1 of building through winter: what actually happened","Week 1. I posted every single day, which I have literally never done. Finished the semester. Biggest win: [win]. Hardest day: [day]. Next week is Christmas week, so it's about to get chaotic. Still building. Still here.","No new outfit, reuse clips from the week"],
+["Laptop work vlog","Laptop at desk → screen-record GIFTA (make a list, add items) → phone opening the share link","I built an app so my family stops asking what I want for Christmas","Day 8. I built an app so my family stops asking me what I want for Christmas. It's called GIFTA. You make a wish list, add what you actually want, and send people one link. No more gifts you end up returning. I'm making my Christmas list on it right now. If you want to try it, link's in my bio. Tell me what feature I should add next.","Burgundy sweater, gold hoops"],
+["Makeup voiceover","Makeup routine in 6–8 clips → finished look","being the oldest daughter prepared me to run a business","Day 9. I'm the oldest, which means I've basically been project-managing since I was eight. And it turns out that's what running a business is. You keep track of everything, everyone needs something from you, and nobody sees half the work. The difference is now I get to choose what I'm building. Oldest siblings: you already have the skills. Use them for yourself.","Cream knit, soft glam"],
+["Day in my life","Packing bag + laptop → loading the car → driving clips → arriving home → cozy evening","day in my life: going home for the holidays","Day 10. Packing up and heading home for the holidays. [packing] Laptop's coming because the businesses don't take a break. [driving] Going home always feels like being excited and sixteen again at the same time. [arrive] This break, I'm actually trying to rest too. We'll see how that goes.","Neutral sweatsuit set, long coat, sneakers, gold studs"],
+["Tech girl tip","Screen-record each app you use → phone/laptop B-roll → cozy setup","3 tech things that keep my life from falling apart","Day 11. Three tech things that keep my life together. One: a calendar I actually live in. If it's not on there, it's not happening. Two: AI for school and my business. I use it to break big projects into small steps so I don't freeze. Three: a notes app where I dump every idea the second I have it, because I'll forget it in five minutes. Merry Christmas Eve. [name the actual apps you use]","Cozy holiday pajama set"],
+["Real talk GRWM","Christmas GRWM → finished look → tree/gifts B-roll","christmas grwm + what I'm actually grateful for this year","Day 12, Merry Christmas. What I'm actually grateful for this year: [person or people]. My hair clients who keep booking me. Finally building things instead of just thinking about them. And honestly, me, for not quitting on the hard days. That's it. Go enjoy your day.","Deep red or emerald satin/velvet top + gold"],
+["Reset vlog","Wrapping paper mess → putting gifts away → hair clips → planning next week","the day-after-christmas reset","Day 13. The holidays took me out, so it's reset day. [cleaning] Putting gifts away and clearing the mess. [hair] Doing my hair because I can't start a week like this. [planner] Next week: one big build, New Year's, and actually sleeping.","Lounge set + satin scarf → fresh hair"],
+["Recap + batch film","Week's clips into a CapCut photo-dump template → batch film Days 15–17 after","week 2: honestly, how's it going?","Week 2. Real answer: [how you actually feel]. Holidays are a lot. People actually tried GIFTA, which is crazy. This week: a sneak peek at something I've been building, New Year's, and a reset. Drop a white heart if you're still here.","No new outfit, reuse clips"],
+["Laptop work vlog","Laptop + notebook → blurred screen → typing close-up → sketches/notes → you looking at the screen","I'm building something rooted in my culture and can't say much yet","Day 15. I'm building something rooted in my culture and I can't say much yet. I'm Idoma, and I've been thinking about how tech can carry where you come from instead of erasing it. That's what this is. It's tech, and it's built for real businesses. That's all I'm saying for now. Follow if you want to know first when it drops.","Brown blazer, cream top, gold jewelry, sleek hair"],
+["Makeup voiceover","Makeup routine in 6–8 clips → finished look","how I'd start a business in 2027 with no money","Day 16. If I had to start from zero in 2027, here's what I'd do. One: start with a skill you already have. My hair business started because I was already doing hair. Two: post the process before it's perfect. Three: use free tools and AI to figure out what you don't know yet. Four: get one paying person before you build anything big. You don't need money to start. You need to start.","Fitted black top, gold jewelry"],
+["Day in my life","Morning coffee → laptop → phone with client messages → doing a client's hair (with their OK) → lunch → night wind-down","a realistic work-from-home day running my businesses","Day 17. Work-from-home day. [morning] Mornings are for answering hair clients and planning the week. [laptop] Afternoon is coding. Today it's [project]. [hair] Squeezed in a client. [night] And I'm winding down early because tomorrow's New Year's Eve.","Comfy knit set, hair up"],
+["Tech girl tip","Screen-record your goal setup → calendar blocks → laptop B-roll → NYE getting ready","the tech girl way to do new year's resolutions","Day 18. Instead of a resolutions list I forget by January 3rd, here's what I do. I put my goals somewhere I see every day. Each goal gets one small weekly action, so 'grow my business' becomes 'post three times this week.' Then those actions go on my calendar like appointments. Goals without a system are just wishes. Happy New Year's Eve.","Black or gold sparkly top, bold lip"],
+["Real talk GRWM","Slow New Year's Day GRWM → coffee → window light","grwm while I tell you what 2026 actually taught me","Day 19. Happy New Year. What 2026 taught me: One, rest isn't something you have to earn. Two, you find out who's really for you when things get hard. Three, you don't have to feel ready to start. I built apps this year without feeling ready. What did this year teach you? [swap any lesson that isn't true for you]","Champagne satin top, soft glam"],
+["Reset vlog","Fresh sheets → closet clean-out → hair → making a vision board → board reveal","new year reset with me","Day 20. New year reset. Fresh sheets, cleaned out my closet, did my hair, and made a vision board for 2027. My three words for this year: [word], [word], [word]. What are yours?","Neutral lounge set → hair done"],
+["Recap + batch film","Week's clips into a CapCut photo-dump template → batch film Days 22–24 after","three weeks in. here's what actually changed","Three weeks in. I'm sleeping a little better. I'm posting every day, which I never thought I'd do. I showed you what I'm building. Not everything's fixed, and some days are still heavy. But I keep showing up, and that counts. One more week.","No new outfit, reuse clips"],
+["Laptop work vlog","Desk setup → screen-record InternIQ → typing → resume on screen","applying to internships is a full-time job so I'm building an app to do it","Day 22. Applying to internships is a full-time job, so I'm building an app to help. It's called InternIQ. You put in your resume and a job posting, and it tailors your resume, tells you how good a fit you are, and helps draft the application. Still building it, but if you're applying for summer internships, comment 'intern' and I'll tell you when you can try it.","Blazer over a knit, gold studs"],
+["Makeup voiceover","Makeup routine in 6–8 clips → finished look","things nobody tells you about being a girl in tech","Day 23. Things nobody tells you about being a girl in tech. One: sometimes you're the only woman in the room, and you have to act like you belong before you feel it. Two: finding your people changes everything. For me that's Women in Cybersecurity. Three: you can love beauty and still be the smartest person in the room. Those aren't opposites. Four: your weird mix of interests is the advantage.","Glasses, black top, gold (tech girl look)"],
+["Day in my life","Opening blinds → short walk outside → coffee shop with laptop → cooking a real meal → night routine","how I get through a gray winter day","Day 24. Gray winter days are the hardest for me, so here's how I get through one. Open the blinds first thing, even when it's gloomy. Get outside at least once, even for ten minutes. Work somewhere that isn't my bed. Eat an actual meal. None of it is magic. It just keeps the day from swallowing me.","Neutral puffer, knit beanie, scarf"],
+["Tech girl tip","Laptop B-roll → WiCyS/class clips if you have them → screen of a project","how I got into cybersecurity starting from zero","Day 25. I knew nothing about cybersecurity when I started. What actually helped: One, I joined Women in Cybersecurity, and now I'm secretary of my school's chapter. Two, I took the intro classes and did the projects even when I was lost. Three, I picked a topic I actually cared about, tracker stalking, and went deep. You don't need to be a genius. You need to start.","Black top, glasses, gold"],
+["Real talk GRWM","Face wash → moisturizer → lip gloss → getting dressed → sitting on bed","this is the kind of day nobody posts","Day 26. This is the kind of day nobody posts, so I'm posting it. No full face today. Face wash, moisturizer, lip gloss, that's it. Some days the win is just showering and getting dressed. If that's you today, it counts. I promise it counts.","White tee + cardigan, simple bun"],
+["Reset vlog","Hair process timelapse → hair reveal → desk + planner setup for the semester","back-to-school reset, new semester hair included","Day 27. Back-to-school reset. Hair first, because if my hair's done I'm a different person. [desk] Then setting up my planner and desk for the semester. And if you need your hair done before classes start, I'm booking. Link in bio.","Neutral set → new hairstyle reveal"],
+["Recap + batch film","Week's clips into a CapCut photo-dump template → batch film Days 29–30 after","week 4 honest check-in","Week 4. Two days left. This series did more for me than I expected. Not because winter got easy, but because I had a reason to do something every day. Classes start tomorrow, and Day 30 is Tuesday. Stay for the finale.","No new outfit, reuse clips"],
+["Laptop work vlog","Walking to class → lecture hall/library → screen recordings of GIFTA + InternIQ → blurred screen for the secret project","first day of the semester + everything I'm building","Day 29. First day of the semester, and here's everything I'm building. GIFTA, the wish-list app. InternIQ, for internship applications. Something bigger I'm keeping quiet for now. Plus school, plus my hair business. I'm going to keep posting the process. Which one do you want to see more of?","Long coat, knit, trousers, gold hoops, fresh hair"],
+["Makeup voiceover","Full glam routine → montage of clips from all 30 days at the end","day 30: what showing up every day did for me","Day 30. A month ago I said I'd build through the winter instead of disappearing. I posted every single day. I showed you GIFTA, InternIQ, and a sneak peek of what's next. Some days were good, and some days the win was just getting dressed. If you're in your own slump: you don't have to fix everything. Just do one thing today. Thank you for watching. Phase 2 soon.","Best look of the series: camel/cream set, full soft glam, gold"]
+];
+const WEEK = [["Mon","Laptop work vlog"],["Tue","Makeup voiceover"],["Wed","Day in my life"],["Thu","Tech girl tip"],["Fri","Real talk GRWM"],["Sat","Reset vlog"],["Sun","Recap + batch film"]];
+const KEY = 'winterPlan.v1';
+let S = {filmed:{}, posted:{}, shots:{}};
+try{ const s = JSON.parse(localStorage.getItem(KEY) || 'null'); if(s) S = Object.assign(S, s); }catch(e){}
+const save = () => { try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} };
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const dateOf = i => new Date(START[0], START[1], START[2] + i);
+const now = new Date(), t0 = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+const todayI = Math.round((t0 - dateOf(0)) / 864e5);
+let cur = Math.min(29, Math.max(0, todayI));
+const $ = id => document.getElementById(id);
+const fmt = (d, o) => d.toLocaleDateString('en-US', o);
+const check = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
+
+function top(){
+  const n = Object.values(S.posted).filter(Boolean).length;
+  $('posted').textContent = n + '/30';
+  $('dots').innerHTML = D.map((_, i) => `<i class="${S.posted[i] ? 'p' : S.filmed[i] ? 'f' : ''}"></i>`).join('');
+}
+function strip(){
+  $('strip').innerHTML = D.map((_, i) => {
+    const d = dateOf(i);
+    return `<button class="chip ${i === cur ? 'on' : ''} ${i === todayI ? 'today' : ''} ${S.posted[i] ? 'done' : ''}" data-i="${i}" aria-label="Day ${i + 1}, ${fmt(d, {weekday:'long', month:'long', day:'numeric'})}"><small>${fmt(d, {weekday:'short'})}</small><b>${i + 1}</b><small>${fmt(d, {month:'short', day:'numeric'})}</small></button>`;
+  }).join('');
+  const on = $('strip').querySelector('.chip.on');
+  if(on) on.scrollIntoView({inline:'center', block:'nearest'});
+}
+function card(){
+  const [theme, shots, hook, vo, fit] = D[cur];
+  const d = dateOf(cur);
+  const rel = cur === todayI ? 'Today' : cur === todayI + 1 ? 'Tomorrow' : fmt(d, {weekday:'long'});
+  const list = shots.split(' → ');
+  const voHTML = esc(vo).replace(/\[([^\]]+)\]/g, '<em>$1</em>');
+  $('card').innerHTML = `
+    <div class="meta"><span class="pill">${esc(theme)}</span><span class="date">${rel} · ${fmt(d, {month:'long', day:'numeric'})}</span></div>
+    <h2 class="day">Day ${cur + 1}</h2>
+    <div class="lbl">Hook on screen <button class="copy" data-copy="hook">Copy</button></div>
+    <p class="hook">${esc(hook)}</p>
+    <div class="lbl">Clips to film</div>
+    <ul class="shots">${list.map((s, j) => { const k = cur + '-' + j, on = S.shots[k]; return `<li><button class="${on ? 'done' : ''}" data-shot="${k}" aria-pressed="${on ? 'true' : 'false'}"><span class="box">${on ? check : ''}</span><span>${esc(s)}</span></button></li>`; }).join('')}</ul>
+    <div class="lbl">Voiceover <button class="copy" data-copy="vo">Copy</button></div>
+    <p class="vo">${voHTML}</p>
+    <div class="lbl">Outfit</div>
+    <div class="fit"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M9 3.5 4 6l1.5 5H8v9.5h8V11h2.5L20 6l-5-2.5c-.5 1.5-1.6 2.3-3 2.3S9.5 5 9 3.5z"/></svg><p>${esc(fit)}</p></div>
+    <div class="acts">
+      <button class="tog ${S.filmed[cur] ? 'on' : ''}" data-tog="filmed" aria-pressed="${!!S.filmed[cur]}">${S.filmed[cur] ? '✓ Filmed' : 'Mark filmed'}</button>
+      <button class="tog ${S.posted[cur] ? 'on' : ''}" data-tog="posted" aria-pressed="${!!S.posted[cur]}">${S.posted[cur] ? '✓ Posted' : 'Mark posted'}</button>
+    </div>`;
+  $('prev').style.visibility = cur > 0 ? 'visible' : 'hidden';
+  $('next').style.visibility = cur < 29 ? 'visible' : 'hidden';
+}
+function go(i){ cur = Math.min(29, Math.max(0, i)); card(); strip(); }
+function all(){ top(); strip(); card(); }
+
+$('week').innerHTML = WEEK.map(w => `<div><b>${w[0]}</b><span>${w[1]}</span></div>`).join('');
+$('strip').addEventListener('click', e => { const b = e.target.closest('.chip'); if(b) go(+b.dataset.i); });
+$('prev').addEventListener('click', () => go(cur - 1));
+$('next').addEventListener('click', () => go(cur + 1));
+document.addEventListener('keydown', e => { if(e.key === 'ArrowLeft') go(cur - 1); if(e.key === 'ArrowRight') go(cur + 1); });
+$('card').addEventListener('click', async e => {
+  const sh = e.target.closest('[data-shot]');
+  if(sh){ const k = sh.dataset.shot; S.shots[k] = !S.shots[k]; save(); card(); return; }
+  const tg = e.target.closest('[data-tog]');
+  if(tg){ const k = tg.dataset.tog; S[k][cur] = !S[k][cur]; if(k === 'posted' && S.posted[cur]) S.filmed[cur] = true; save(); all(); return; }
+  const cp = e.target.closest('[data-copy]');
+  if(cp){
+    const txt = cp.dataset.copy === 'hook' ? D[cur][2] : D[cur][3].replace(/\s*\[[^\]]*\]\s*/g, ' ').replace(/\s+/g, ' ').trim();
+    try{ await navigator.clipboard.writeText(txt); cp.textContent = 'Copied'; }catch(err){ cp.textContent = 'Copy failed'; }
+    setTimeout(() => { cp.textContent = 'Copy'; }, 1600);
+  }
+});
+all();
+}
+</script>
+</body>
+</html>
